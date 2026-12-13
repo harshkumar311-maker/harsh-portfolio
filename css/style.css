@@ -831,3 +831,8 @@ section {
     }
 }
 
+.contact-footer a {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
